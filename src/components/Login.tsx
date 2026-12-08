@@ -146,7 +146,7 @@ export function Login({ onLogin }: LoginProps) {
 <div className="mt-6 pt-6 border-t border-gray-200">
 <p className="text-center text-gray-500 text-sm">
               Demo credentials: <br />
-<span className="font-mono text-gray-700">info@ceec-icglr-cirgl.org</span> / <span className="font-mono text-gray-700">admin123</span>
+<span className="font-mono text-gray-700"></span> / <span className="font-mono text-gray-700"></span>
             </p>
           </div>
         </div>
